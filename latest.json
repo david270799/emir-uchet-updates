@@ -7,10 +7,10 @@
     "size": 4654683
   },
   "desktop": {
-    "version": "1.1.0",
-    "notes": "Calculator in amount fields (1700+2000), cursor fix, sync time label; APK 2.3, screenshots",
-    "url": "https://github.com/david270799/emir-uchet-updates/releases/download/desktop-1.1.0/EmirUchet-1.1.0.msi",
+    "version": "1.2.0",
+    "notes": "• Главная листается по месяцам: кнопки «‹ Ноябрь» и «Январь ›»\n• Отчёты за любой период: месяц, свой период «с — по» или целый год\n• Понятные кнопки смены месяца в Операциях и Табеле",
+    "url": "https://github.com/david270799/emir-uchet-updates/releases/download/desktop-1.2.0/EmirUchet-1.2.0.msi",
     "size": 104927644,
-    "setup": "https://github.com/david270799/emir-uchet-updates/releases/download/desktop-1.1.0/EmirUchet-Setup-1.1.0.exe"
+    "setup": "https://github.com/david270799/emir-uchet-updates/releases/download/desktop-1.2.0/EmirUchet-Setup-1.2.0.exe"
   }
 }
